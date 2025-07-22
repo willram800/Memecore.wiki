@@ -59,7 +59,7 @@ You can request deletion of your server’s data by contacting us via the [Suppo
 
 You may remove MemeCore from your server at any time to stop further data collection. You may also request a copy or deletion of your stored data.
 
-To make a request, please open a ticket in our [Support Server](https://discord.gg/YOURSERVER).
+To make a request, please open a ticket in our [Support Server](https://discord.gg/8zKWzrmPbT).
 
 ---
 
@@ -71,7 +71,7 @@ We may update this Privacy Policy occasionally. Changes will be posted on this p
 
 ## 8. Contact
 
-For questions, concerns, or data requests, please contact the bot developer through the [Support Server](https://discord.gg/YOURSERVER).
+For questions, concerns, or data requests, please contact the bot developer through the [Support Server](https://discord.gg/8zKWzrmPbT).
 
 ---
 
