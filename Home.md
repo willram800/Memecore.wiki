@@ -1,1 +1,1 @@
-Welcome to the Memecore wiki!
+Welcome to the Memecore Official site 
