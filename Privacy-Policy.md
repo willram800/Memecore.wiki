@@ -51,7 +51,7 @@ Data may be shared only:
 
 All data is stored securely and only accessible to the bot developer. Reasonable precautions are taken to prevent unauthorized access.
 
-You can request deletion of your server’s data by contacting us via the [Support Server](https://discord.gg/YOURSERVER).
+You can request deletion of your server’s data by contacting us via the [Support Server](https://discord.gg/8zKWzrmPbT).
 
 ---
 
